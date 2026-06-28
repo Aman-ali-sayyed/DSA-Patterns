@@ -1,0 +1,655 @@
+# DSA PATTERNS QUICK REFERENCE GUIDE
+
+## How to Identify Which Pattern to Use
+
+### 🎯 Pattern Recognition Cheat Sheet
+
+---
+
+## 1️⃣ TWO POINTERS
+**When to use:**
+- Input is a **sorted array or linked list**
+- Need to find pairs, triplets, or compare elements
+- Problems mention "pair", "triplet", or "subarray"
+
+**Common keywords:**
+- Sorted array
+- Pair with target sum
+- Remove duplicates
+- Compare elements from both ends
+
+**Example Problems:**
+- Two Sum (sorted array)
+- Three Sum
+- Remove duplicates
+- Container with most water
+- Palindrome checking
+
+---
+
+## 2️⃣ SLIDING WINDOW
+**When to use:**
+- Dealing with **contiguous subarrays or substrings**
+- Need to find max/min subarray of size K
+- Problems mention "window", "subarray", "substring"
+
+**Common keywords:**
+- Maximum/minimum sum of subarray
+- Longest substring with K distinct characters
+- Subarray with given sum
+- Contiguous sequence
+
+**Example Problems:**
+- Maximum sum subarray of size K
+- Longest substring without repeating characters
+- Minimum window substring
+- Fruits into baskets
+
+---
+
+## 3️⃣ FAST & SLOW POINTERS
+**When to use:**
+- **Linked list** problems
+- Detect cycles
+- Find middle element
+- Problems with circular arrays
+
+**Common keywords:**
+- Cycle detection
+- Middle of linked list
+- Happy number
+- Circular array
+
+**Example Problems:**
+- LinkedList cycle
+- Start of cycle
+- Middle of LinkedList
+- Palindrome LinkedList
+- Happy Number
+
+---
+
+## 4️⃣ BINARY SEARCH
+**When to use:**
+- **Sorted array** or search space
+- Need to search in O(log n) time
+- Find boundaries or positions
+
+**Common keywords:**
+- Sorted array
+- Search in rotated array
+- Find position
+- Peak element
+
+**Example Problems:**
+- Binary search
+- Search in rotated sorted array
+- First and last position
+- Peak element
+- Square root
+
+---
+
+## 5️⃣ MERGE INTERVALS
+**When to use:**
+- Problems with **intervals or time ranges**
+- Overlapping intervals
+- Scheduling conflicts
+
+**Common keywords:**
+- Merge intervals
+- Overlapping
+- Meetings/schedules
+- Time ranges
+
+**Example Problems:**
+- Merge intervals
+- Insert interval
+- Meeting rooms
+- Minimum meeting rooms
+- Interval intersection
+
+---
+
+## 6️⃣ CYCLIC SORT
+**When to use:**
+- Array contains numbers in **range [1, n]**
+- Find missing/duplicate numbers
+- Numbers are close to array indices
+
+**Common keywords:**
+- Range [1, n]
+- Missing number
+- Duplicate number
+- Consecutive integers
+
+**Example Problems:**
+- Find missing number
+- Find all duplicates
+- Find corrupt pair
+- First missing positive
+
+---
+
+## 7️⃣ IN-PLACE REVERSAL OF LINKED LIST
+**When to use:**
+- Need to **reverse a linked list** or part of it
+- Problems mention reversing nodes
+
+**Common keywords:**
+- Reverse linked list
+- Reverse sublist
+- Reverse every K nodes
+
+**Example Problems:**
+- Reverse LinkedList
+- Reverse sub-list
+- Reverse every K-element sub-list
+- Rotate list
+
+---
+
+## 8️⃣ TREE BFS (Breadth First Search)
+**When to use:**
+- **Level-by-level** tree traversal
+- Need to process tree by levels
+- Find level order information
+
+**Common keywords:**
+- Level order traversal
+- Level by level
+- Zigzag traversal
+- Left/right view
+
+**Example Problems:**
+- Level order traversal
+- Zigzag traversal
+- Minimum depth
+- Level averages
+- Right/Left view
+
+---
+
+## 9️⃣ TREE DFS (Depth First Search)
+**When to use:**
+- Need to traverse **all paths** from root to leaf
+- Path-based problems
+- Tree height/depth problems
+
+**Common keywords:**
+- Path from root to leaf
+- Sum of path numbers
+- Tree diameter
+- Maximum depth
+
+**Example Problems:**
+- Path sum
+- All paths for sum
+- Tree diameter
+- Maximum depth
+- Path sum III
+
+---
+
+## 🔟 TWO HEAPS
+**When to use:**
+- Need to find **median**
+- Problems with "median", "middle value"
+- Maintain two groups (smaller/larger half)
+
+**Common keywords:**
+- Median
+- Middle value
+- Sliding window median
+
+**Example Problems:**
+- Find median from data stream
+- Sliding window median
+- Maximize capital
+
+---
+
+## 1️⃣1️⃣ SUBSETS
+**When to use:**
+- Need to find all **combinations or permutations**
+- Generate all possible subsets
+- Problems mention "all possible", "combinations"
+
+**Common keywords:**
+- All subsets
+- All permutations
+- All combinations
+- Power set
+
+**Example Problems:**
+- Subsets
+- Permutations
+- Letter case permutation
+- Combination sum
+
+---
+
+## 1️⃣2️⃣ MODIFIED BINARY SEARCH
+**When to use:**
+- **Modified sorted array** (rotated, bitonic)
+- Search in special arrays
+- Find min/max in modified sorted array
+
+**Common keywords:**
+- Rotated sorted array
+- Bitonic array
+- Mountain array
+
+**Example Problems:**
+- Search in rotated array
+- Find minimum in rotated array
+- Search in bitonic array
+- Find peak in mountain array
+
+---
+
+## 1️⃣3️⃣ TOP K ELEMENTS
+**When to use:**
+- Need **K largest/smallest elements**
+- Problems mention "top K", "K closest", "K frequent"
+- Use heap/priority queue
+
+**Common keywords:**
+- K largest
+- K smallest
+- Top K frequent
+- K closest points
+
+**Example Problems:**
+- Kth largest element
+- K closest points
+- Top K frequent elements
+- K pairs with largest sums
+
+---
+
+## 1️⃣4️⃣ K-WAY MERGE
+**When to use:**
+- **Merge K sorted arrays or lists**
+- Problems with multiple sorted inputs
+- Use min heap
+
+**Common keywords:**
+- Merge K sorted
+- K sorted arrays/lists
+- Smallest range
+
+**Example Problems:**
+- Merge K sorted lists
+- Kth smallest in M sorted arrays
+- Smallest range covering K lists
+
+---
+
+## 1️⃣5️⃣ DYNAMIC PROGRAMMING
+
+### 15.1: 0/1 KNAPSACK PATTERN
+**When to use:**
+- **Optimization** with binary choice (take/not take)
+- Subset selection problems
+- Target sum problems
+
+**Common keywords:**
+- Subset sum
+- Partition
+- Target sum
+- 0/1 choice
+
+**Example Problems:**
+- 0/1 Knapsack
+- Subset sum
+- Equal subset partition
+- Target sum
+
+### 15.2: UNBOUNDED KNAPSACK
+**When to use:**
+- **Unlimited supply** of items
+- Coin change type problems
+- Can use item multiple times
+
+**Common keywords:**
+- Unlimited supply
+- Coin change
+- Minimum coins
+- Rod cutting
+
+**Example Problems:**
+- Coin change
+- Coin change II
+- Unbounded knapsack
+- Rod cutting
+
+### 15.3: FIBONACCI PATTERN
+**When to use:**
+- Solution depends on **previous states**
+- Recurrence relation like f(n) = f(n-1) + f(n-2)
+
+**Common keywords:**
+- Staircase
+- House robber
+- Jump game
+
+**Example Problems:**
+- Climbing stairs
+- House robber
+- Fibonacci number
+- Jump game
+
+### 15.4: LONGEST COMMON SUBSEQUENCE
+**When to use:**
+- **Compare two strings/arrays**
+- Find common elements
+- Edit operations
+
+**Common keywords:**
+- Longest common
+- Edit distance
+- String similarity
+
+**Example Problems:**
+- Longest common subsequence
+- Edit distance
+- Longest common substring
+- Minimum deletions
+
+### 15.5: PALINDROMIC SUBSEQUENCE
+**When to use:**
+- **Palindrome** problems
+- Substring or subsequence palindromes
+
+**Common keywords:**
+- Palindrome
+- Longest palindromic
+- Palindromic substrings
+
+**Example Problems:**
+- Longest palindromic substring
+- Longest palindromic subsequence
+- Minimum deletions for palindrome
+- Count palindromic substrings
+
+---
+
+## 1️⃣6️⃣ BACKTRACKING
+**When to use:**
+- Need to explore **all possibilities**
+- Generate all valid solutions
+- Constraint satisfaction problems
+
+**Common keywords:**
+- All possible solutions
+- Generate all
+- Valid arrangements
+- N-Queens
+
+**Example Problems:**
+- N-Queens
+- Sudoku solver
+- Generate parentheses
+- Word search
+- Combination sum
+
+---
+
+## 1️⃣7️⃣ GRAPH PATTERNS
+
+### BFS (Breadth First Search)
+**When to use:**
+- **Shortest path** (unweighted)
+- Level-by-level exploration
+- Minimum steps/moves
+
+**Common keywords:**
+- Shortest path
+- Minimum steps
+- Level order
+
+**Example Problems:**
+- Shortest path in binary matrix
+- Word ladder
+- Minimum knight moves
+- Rotting oranges
+
+### DFS (Depth First Search)
+**When to use:**
+- **Explore all paths**
+- Connected components
+- Cycle detection
+
+**Common keywords:**
+- Connected components
+- Number of islands
+- Clone graph
+- All paths
+
+**Example Problems:**
+- Number of islands
+- Clone graph
+- Course schedule
+- All paths from source
+
+---
+
+## 1️⃣8️⃣ MONOTONIC STACK
+**When to use:**
+- Find **next greater/smaller element**
+- Problems with "next larger/smaller"
+- Maintain increasing/decreasing order
+
+**Common keywords:**
+- Next greater element
+- Next smaller element
+- Temperature/histogram problems
+
+**Example Problems:**
+- Next greater element
+- Daily temperatures
+- Largest rectangle in histogram
+- Trapping rain water
+
+---
+
+## 1️⃣9️⃣ TRIE (PREFIX TREE)
+**When to use:**
+- **String prefix operations**
+- Multiple string searches
+- Dictionary/autocomplete problems
+
+**Common keywords:**
+- Prefix
+- Word search
+- Dictionary
+- Autocomplete
+
+**Example Problems:**
+- Implement Trie
+- Word search II
+- Design search autocomplete
+- Longest common prefix
+
+---
+
+## 2️⃣0️⃣ UNION FIND (DISJOINT SET)
+**When to use:**
+- **Connected components**
+- Dynamic connectivity
+- Detect cycles in undirected graph
+
+**Common keywords:**
+- Connected components
+- Redundant connection
+- Accounts merge
+- Number of provinces
+
+**Example Problems:**
+- Number of connected components
+- Redundant connection
+- Accounts merge
+- Friend circles
+
+---
+
+## 🎓 DECISION TREE
+
+```
+START
+  |
+  ├─ Is it a SORTED ARRAY?
+  │   ├─ YES → Need to find pairs/triplets? → TWO POINTERS
+  │   └─ YES → Need to search? → BINARY SEARCH
+  |
+  ├─ Is it about CONTIGUOUS SUBARRAY/SUBSTRING?
+  │   └─ YES → SLIDING WINDOW
+  |
+  ├─ Is it a LINKED LIST problem?
+  │   ├─ Cycle detection? → FAST & SLOW POINTERS
+  │   └─ Reversal? → IN-PLACE REVERSAL
+  |
+  ├─ Is it about INTERVALS/TIME RANGES?
+  │   └─ YES → MERGE INTERVALS
+  |
+  ├─ Array with numbers in range [1, n]?
+  │   └─ YES → CYCLIC SORT
+  |
+  ├─ Is it a TREE problem?
+  │   ├─ Level by level? → TREE BFS
+  │   └─ Root to leaf paths? → TREE DFS
+  |
+  ├─ Need to find MEDIAN?
+  │   └─ YES → TWO HEAPS
+  |
+  ├─ Need all COMBINATIONS/PERMUTATIONS?
+  │   └─ YES → SUBSETS or BACKTRACKING
+  |
+  ├─ Need TOP K elements?
+  │   └─ YES → TOP K ELEMENTS (Heap)
+  |
+  ├─ Merge K sorted lists/arrays?
+  │   └─ YES → K-WAY MERGE
+  |
+  ├─ OPTIMIZATION problem with choices?
+  │   └─ YES → DYNAMIC PROGRAMMING
+  |
+  ├─ Is it a GRAPH problem?
+  │   ├─ Shortest path? → BFS
+  │   ├─ Connected components? → DFS or UNION FIND
+  │   └─ Cycle detection? → UNION FIND
+  |
+  ├─ Next greater/smaller element?
+  │   └─ YES → MONOTONIC STACK
+  |
+  └─ String prefix operations?
+      └─ YES → TRIE
+```
+
+---
+
+## 📋 COMPLEXITY REFERENCE
+
+| Pattern | Time Complexity | Space Complexity |
+|---------|----------------|------------------|
+| Two Pointers | O(n) | O(1) |
+| Sliding Window | O(n) | O(k) |
+| Fast & Slow Pointers | O(n) | O(1) |
+| Binary Search | O(log n) | O(1) |
+| Merge Intervals | O(n log n) | O(n) |
+| Cyclic Sort | O(n) | O(1) |
+| Reverse LinkedList | O(n) | O(1) |
+| Tree BFS | O(n) | O(n) |
+| Tree DFS | O(n) | O(h) |
+| Two Heaps | O(log n) insert | O(n) |
+| Subsets | O(2^n) | O(n) |
+| Top K Elements | O(n log k) | O(k) |
+| K-way Merge | O(n log k) | O(k) |
+| Dynamic Programming | O(n*m) typically | O(n*m) |
+| Backtracking | O(n!) typically | O(n) |
+| Graph BFS/DFS | O(V + E) | O(V) |
+| Monotonic Stack | O(n) | O(n) |
+| Trie | O(m) per op | O(n*m) |
+| Union Find | O(α(n)) ≈ O(1) | O(n) |
+
+---
+
+## 💡 STUDY TIPS
+
+1. **Start with Pattern 1-5** - These are the most common
+2. **Practice 5-10 problems per pattern** before moving on
+3. **Focus on pattern recognition** - The actual coding is secondary
+4. **Create your own problem list** for each pattern
+5. **Time yourself** - Aim to solve within 30-45 minutes
+6. **Review solutions** - Even when you solve it, check optimal solutions
+
+---
+
+## 🎯 PRACTICE ORDER (Recommended)
+
+### Week 1-2: Foundation
+1. Two Pointers
+2. Sliding Window
+3. Fast & Slow Pointers
+4. Binary Search
+
+### Week 3-4: Trees & Graphs
+5. Tree BFS
+6. Tree DFS
+7. Graph BFS/DFS
+
+### Week 5-6: Advanced Arrays
+8. Merge Intervals
+9. Cyclic Sort
+10. Top K Elements
+11. Monotonic Stack
+
+### Week 7-8: Dynamic Programming
+12. All DP patterns (requires most practice)
+
+### Week 9-10: Advanced Patterns
+13. Backtracking
+14. Trie
+15. Union Find
+16. Two Heaps
+17. K-way Merge
+
+---
+
+## 📊 PROBLEM DIFFICULTY INDICATORS
+
+**Easy Problems:**
+- Single pattern application
+- Clear problem statement
+- Straightforward implementation
+
+**Medium Problems:**
+- May combine 2 patterns
+- Some optimization required
+- Edge cases to consider
+
+**Hard Problems:**
+- Multiple patterns combined
+- Heavy optimization needed
+- Complex edge cases
+- Often DP or Graph problems
+
+---
+
+## ✅ CHECKLIST FOR PROBLEM SOLVING
+
+1. [ ] Read problem carefully
+2. [ ] Identify input/output
+3. [ ] Look for keywords (sorted, substring, intervals, etc.)
+4. [ ] Identify the pattern(s)
+5. [ ] Think about edge cases
+6. [ ] Write pseudocode
+7. [ ] Code the solution
+8. [ ] Test with examples
+9. [ ] Optimize if needed
+10. [ ] Review complexity
+
+---
+
+Good luck with your DSA preparation! 🚀
